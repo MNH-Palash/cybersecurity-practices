@@ -1,0 +1,5 @@
+Risk ID,Asset or process,Illustrative risk scenario,Likelihood (1-5),Impact (1-5),Inherent score,Illustrative treatment,Example owner,Status
+R-001,User accounts,Compromised credentials could permit unauthorized access,3,4,12,Enable MFA and review privileged access,IT Security,Example only
+R-002,Network perimeter,An overly permissive firewall rule could expose an internal service,3,4,12,Review rule necessity and restrict source/destination,Network Administrator,Example only
+R-003,Backups,Backup failure could delay restoration after data loss,2,5,10,Monitor backup jobs and test restoration,IT Operations,Example only
+R-004,Endpoint devices,Unpatched endpoints could be exploited,4,3,12,Apply risk-based patching and endpoint monitoring,Endpoint Administrator,Example only
